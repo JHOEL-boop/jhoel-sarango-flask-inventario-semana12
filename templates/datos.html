@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Datos desde TXT</h2>
+
+<ul>
+{% for d in txt %}
+<li>{{d}}</li>
+{% endfor %}
+</ul>
+
+<h2>Datos desde CSV</h2>
+
+<ul>
+{% for d in csv_data %}
+<li>{{d}}</li>
+{% endfor %}
+</ul>
+
+<h2>Datos desde SQLite</h2>
+
+<ul>
+{% for p in productos %}
+<li>{{p.nombre}} - {{p.precio}}</li>
+{% endfor %}
+</ul>
+
+{% endblock %}
